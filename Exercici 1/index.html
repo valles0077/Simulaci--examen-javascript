@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="ca">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exercici 1</title>
+</head>
+<body>
+    <script>
+        let nom;
+        let edat;
+
+        nom = prompt('Entra el teu nom: ');
+        edat = prompt('Entra la teva edat: ');
+
+        document.write('Hola '+nom+' tens '+edat+' anys.')
+
+        
+        if(nom=="") {
+            document.write('Error. El nom està buit.');
+        }
+
+        if (edat<0) {
+            document.write(' Error en la edat.');
+        }
+    </script>
+</body>
+</html>

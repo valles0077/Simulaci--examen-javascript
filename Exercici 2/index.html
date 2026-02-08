@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="ca">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exercici 2</title>
+</head>
+<body>
+    <script>
+        let n1;
+
+        n1 = prompt('Entra un número enter: ');
+
+        if(n1%3==0 && n1%5==0) {
+            document.write('FizzBuzz');
+        } else {
+            if (n1%3==0) {
+            document.write('Fizz');
+            } else {
+                if (n1%5==0) {
+                document.write('Buzz');
+                } else {
+                    if (primer(n1)) {
+                        document.write("És un número primer.")
+                    }
+                }
+            }
+        }
+
+        function primer(n) {
+        if (n1 <= 1) return false;
+
+            for (let i = 2; i < n1; i++) {
+                if (n1 % i == 0) {
+                return false;
+                }
+            }
+            return true;
+        }
+
+
+    </script>
+</body>
+</html>
